@@ -1,0 +1,64 @@
+name: Development log
+
+# Builds the "05 / Development log" assets from real public GitHub data:
+#   devlog-{light,dark}.svg  - stats panel rendered by scripts/devlog.py
+#   snake-{light,dark}.svg   - contribution snake (Platane/snk)
+# and publishes them to the `output` branch so generated files never touch `main`.
+on:
+  schedule:
+    - cron: "17 18 * * *" # daily, 01:17 WIB
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/devlog.yml"
+      - "scripts/devlog.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: devlog
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      # Fallback: start from the last published files, so a failed step below
+      # keeps yesterday's image instead of publishing a broken link.
+      - name: Restore previous output
+        run: |
+          mkdir -p dist
+          if git fetch --depth 1 origin output 2>/dev/null; then
+            git --work-tree=dist checkout FETCH_HEAD -- . || true
+          fi
+          ls -la dist
+
+      - name: Render stats panel
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/devlog.py "${{ github.repository_owner }}" dist
+
+      - name: Generate contribution snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#171918&color_dots=#E4E3DB,#D9F2A6,#C6F36B,#7D9246,#171918
+            dist/snake-dark.svg?color_snake=#F5F4EF&color_dots=#1C1F1B,#34431F,#5F7F2C,#93BE4C,#C6F36B
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "chore: update development log"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
