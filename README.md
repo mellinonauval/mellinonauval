@@ -12,7 +12,7 @@
 
 **Full-stack developer in Malang, Indonesia.** React and Next.js on the front end, REST APIs in Go behind them.
 
-[Portfolio ↗](https://porto-mel.vercel.app) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/mellino-nauval-63955a14b/) &nbsp;·&nbsp; [Email ↗](mailto:mellino.nauval12@gmail.com) &nbsp;·&nbsp; [GitHub ↗](https://github.com/mellinonauval)
+[Portfolio ↗](https://mellino-portofolio.vercel.app/) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/mellino-nauval-63955a14b/) &nbsp;·&nbsp; [Email ↗](mailto:mellino.nauval12@gmail.com) &nbsp;·&nbsp; [GitHub ↗](https://github.com/mellinonauval)
 
 <sub>INDEX &nbsp; [01 About](#about) · [02 Currently building](#building) · [03 Selected projects](#projects) · [04 Technology](#technology) · [05 Development log](#devlog) · [06 Connect](#connect)</sub>
 
@@ -193,7 +193,7 @@ POST   /api/v1/ai/recommend           # JWT · Gemini
   <img src="./assets/journal/section-06-connect-light.svg" width="100%" alt="06 / Connect" />
 </picture>
 
-| **Portfolio** | [porto-mel.vercel.app](https://porto-mel.vercel.app) |
+| **Portfolio** | [mellino-portofolio.vercel.app](https://mellino-portofolio.vercel.app/) |
 | :-- | :-- |
 | **LinkedIn** | [in/mellino-nauval-63955a14b](https://www.linkedin.com/in/mellino-nauval-63955a14b/) |
 | **Email** | [mellino.nauval12@gmail.com](mailto:mellino.nauval12@gmail.com) |
