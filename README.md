@@ -46,7 +46,7 @@ I build web products end to end: the interface people touch and the API and data
 | Repository | Latest work | Last commit |
 | :-- | :-- | :-- |
 | [**tnbts-site**](https://github.com/mellinonauval/tnbts-site) — SIMAKSI booking prototype | Admin dashboard, daily quota on the home page, visitor login | 2026-12-05 |
-| [**porto-mel**](https://github.com/mellinonauval/porto-mel) — 3D personal portfolio | Particles across every chapter, responsive layout | 2026-11-26 |
+| **mellino-portofolio** — personal portfolio (private repo) | Preloader redesign, About page improvements, performance pass | 2026-12-10 |
 
 <sub>Taken from each repository's commit history as of Dec 2026. Most recent milestone: finished the Hacktiv8 Full-Time Golang Program in November 2026.</sub>
 
@@ -129,22 +129,22 @@ POST   /api/v1/ai/recommend           # JWT · Gemini
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/journal/project-04-portfolio-dark.svg" />
-  <img src="./assets/journal/project-04-portfolio-light.svg" width="100%" alt="Project 04: Personal Portfolio — live site, 2026" />
+  <img src="./assets/journal/project-04-portfolio-light.svg" width="100%" alt="Project 04: Personal Portfolio — live site, private repository, Dec 2026" />
 </picture>
 
-**A personal portfolio built as a navigable 3D scene.**
+**An editorial portfolio site that presents my work as case studies, built with Next.js.**
 
-| **Status** | Live site · solo · Feb–Nov 2026 |
+| **Status** | Live site · solo · private repository · Dec 2026 |
 | :-- | :-- |
-| **Built** | A Three.js scene with React Three Fiber and Drei: a desk "entrance", chapter zones and a camera rig, particle effects across chapters, GSAP and Lenis scrolling, responsive layout |
-| **Stack** | React · TypeScript · Vite · Three.js · React Three Fiber · Drei · GSAP · Lenis · Tailwind CSS |
-| **Source** | [porto-mel](https://github.com/mellinonauval/porto-mel) |
-| **Live** | [porto-mel.vercel.app](https://porto-mel.vercel.app) |
+| **Built** | Editorial single-page layout with Work, About, Capabilities and Contact sections · featured case studies with role, stack and live links · custom preloader · smooth scrolling and scroll-driven motion |
+| **Stack** | Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Framer Motion · GSAP · Lenis |
+| **Source** | Private repository |
+| **Live** | [mellino-portofolio.vercel.app](https://mellino-portofolio.vercel.app/) |
 
-<a href="https://porto-mel.vercel.app"><img src="./assets/figures/fig-04-portfolio.jpg" width="100%" alt="Screenshot of the portfolio entrance: a lit 3D desk scene beside the heading 'Mellino — Building digital experiences with intention.'" /></a>
-<sub>FIG. 4 — Entrance scene.</sub>
+<a href="https://mellino-portofolio.vercel.app/"><img src="./assets/figures/fig-04-portfolio.jpg" width="100%" alt="Screenshot of the portfolio home page: the headline 'Building digital products that work beautifully.' in large black and red type on a paper-coloured background." /></a>
+<sub>FIG. 4 — Home page hero.</sub>
 
-<sub>ALSO IN THE ARCHIVE &nbsp; [rivals.gg](https://github.com/mellinonauval/rivals.gg) game-stats concept with mock data · [arcana-ai](https://github.com/mellinonauval/arcana-ai) AI design-platform UI concept · digital invitations: [demo-undangan](https://demo-undangan.vercel.app), [invitation](https://weddinginvitation-chi.vercel.app), [jawa-theme](https://github.com/mellinonauval/jawa-theme) · [ladub-adventures](https://github.com/mellinonauval/ladub-adventures) travel site with an Express + MySQL back end</sub>
+<sub>ALSO IN THE ARCHIVE &nbsp; [porto-mel](https://porto-mel.vercel.app) previous 3D portfolio built with Three.js and React Three Fiber · [rivals.gg](https://github.com/mellinonauval/rivals.gg) game-stats concept with mock data · [arcana-ai](https://github.com/mellinonauval/arcana-ai) AI design-platform UI concept · digital invitations: [demo-undangan](https://demo-undangan.vercel.app), [invitation](https://weddinginvitation-chi.vercel.app), [jawa-theme](https://github.com/mellinonauval/jawa-theme) · [ladub-adventures](https://github.com/mellinonauval/ladub-adventures) travel site with an Express + MySQL back end</sub>
 
 <br />
 
@@ -157,11 +157,11 @@ POST   /api/v1/ai/recommend           # JWT · Gemini
 
 | Layer | Technologies | Used in |
 | :-- | :-- | :-- |
-| **Frontend** | React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML · CSS · MapLibre GL | wargapay-landing, tnbts-site, client sites |
+| **Frontend** | React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML · CSS · MapLibre GL | wargapay-landing, tnbts-site, personal portfolio, client sites |
 | **Backend** | Go (Echo, GORM) · Node.js (Express) · REST · JWT · cron jobs | wargapay-core, gadget-marketplace, ladub-adventures |
 | **Database** | PostgreSQL · Supabase · MySQL · SQLite | wargapay-core, gadget-marketplace, ladub-adventures |
 | **Tools & infrastructure** | Git · GitHub · GitHub Actions · Vite · Vercel · Swagger / OpenAPI · Testify · Midtrans (sandbox) · Gemini API · Mailjet | across the projects above |
-| **Motion & creative** | Three.js · React Three Fiber · GSAP · Framer Motion · Lenis | porto-mel, wargapay-landing, rivals.gg, invitations |
+| **Motion & creative** | Three.js · React Three Fiber · GSAP · Framer Motion · Lenis | personal portfolio, porto-mel, wargapay-landing, rivals.gg, invitations |
 
 <br />
 
