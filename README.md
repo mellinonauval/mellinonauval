@@ -25,13 +25,13 @@
   <img src="./assets/journal/section-01-about-light.svg" width="100%" alt="01 / About" />
 </picture>
 
-I build web products end to end: the interface people touch and the API and data underneath it. I started with production front ends for healthcare-education clients, then went through Hacktiv8's full-time Golang program to work further down the stack. I care about clear interfaces, correct data, and code a teammate can pick up.
+I build web products end to end: the interface people touch and the API and data underneath it. I started with production front ends for healthcare-education clients, then went through Hacktiv8's Back End Golang Night Bootcamp to work further down the stack. I care about clear interfaces, correct data, and code a teammate can pick up.
 
 | **Based in** | Malang, Indonesia |
 | :-- | :-- |
 | **Focus** | Full-stack web: React / Next.js front ends, REST APIs in Go |
 | **Work** | Freelance developer since Feb 2025. Client sites: [malangreproductivetc.id](https://malangreproductivetc.id/), [insanmedikatc.id](https://insanmedikatc.id/), [nextdoc.id](https://nextdoc.id/) |
-| **Training** | Hacktiv8 Full-Time Golang Program, Jul–Nov 2026 |
+| **Training** | Hacktiv8 Back End Golang Night Bootcamp (Honors), Jul–Nov 2026 |
 | **Education** | S1 Building Engineering Education, Universitas Negeri Malang (in progress) |
 
 <br />
@@ -48,7 +48,7 @@ I build web products end to end: the interface people touch and the API and data
 | [**tnbts-site**](https://github.com/mellinonauval/tnbts-site) — SIMAKSI booking prototype | Admin dashboard, daily quota on the home page, visitor login | 2026-12-05 |
 | **mellino-portofolio** — personal portfolio (private repo) | Preloader redesign, About page improvements, performance pass | 2026-12-10 |
 
-<sub>Taken from each repository's commit history as of Dec 2026. Most recent milestone: finished the Hacktiv8 Full-Time Golang Program in November 2026.</sub>
+<sub>Taken from each repository's commit history as of Dec 2026. Most recent milestone: finished the Hacktiv8 Back End Golang Night Bootcamp in November 2026.</sub>
 
 <br />
 
